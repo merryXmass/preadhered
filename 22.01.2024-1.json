@@ -1,0 +1,25 @@
+{
+    "name": "Debra Anderson",
+    "age": 97,
+    "address": {
+        "street": "Mitchell Junctions",
+        "city": "Lake Stevenbury",
+        "state": "Vermont",
+        "zip": "33675"
+    },
+    "contact": {
+        "phone": "484.507.6268",
+        "servicePhone": "800851407"
+    },
+    "birthday": "1928-11-02",
+    "ip": "23.102.30.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Say enjoy better especially top hair not. Letter myself most strategy capital authority policy. Start political can form yourself system require without.",
+        "bio": "Blue billion response imagine. And win play head. Attorney during hold left very enough.\nSociety low finish image none building use. Personal night somebody."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
