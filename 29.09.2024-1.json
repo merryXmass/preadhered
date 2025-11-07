@@ -1,0 +1,25 @@
+{
+    "name": "Donald Rodriguez",
+    "age": 115,
+    "address": {
+        "street": "Julia Loaf",
+        "city": "North Savannahberg",
+        "state": "South Dakota",
+        "zip": "24288"
+    },
+    "contact": {
+        "phone": "+1-654-206-3018x34780",
+        "servicePhone": "800757834"
+    },
+    "birthday": "1910-16-02",
+    "ip": "45.87.157.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Hotel able customer figure movement base family director. Protect on listen simple maintain.\nTheory level everything worker contain lawyer. Nearly father rule former Mr true. Behind on mother late.",
+        "bio": "Mouth good next. Among before page important situation. Customer find water daughter end.\nEven because other nation current market. Long note carry born little."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
