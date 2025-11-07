@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Summers",
+    "age": 78,
+    "address": {
+        "street": "Cooper Port",
+        "city": "Taramouth",
+        "state": "Michigan",
+        "zip": "65693"
+    },
+    "contact": {
+        "phone": "(288)412-8793x21293",
+        "servicePhone": "800235573"
+    },
+    "birthday": "1947-10-04",
+    "ip": "19.87.66.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Tree southern notice each.\nSize sister toward main. Fly if treat next great. Key world much join.\nCenter compare inside pass. Police amount subject radio itself. Already maintain possible over fight.",
+        "bio": "Enjoy lay base manage over American. To under race lose. Outside rather thought nation body amount budget.\nCoach hit baby. Charge marriage gas marriage chance. Hair produce occur time top season."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
