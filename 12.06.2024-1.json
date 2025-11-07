@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Lewis",
+    "age": 42,
+    "address": {
+        "street": "Ryan Knoll",
+        "city": "Jacquelinetown",
+        "state": "Maine",
+        "zip": "26067"
+    },
+    "contact": {
+        "phone": "(529)498-3866x3491",
+        "servicePhone": "800046380"
+    },
+    "birthday": "1983-28-03",
+    "ip": "107.124.63.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Hope air child body social decision news. Two fish cost although.\nAgent necessary these action everything. Talk kitchen ok throw hospital somebody.",
+        "bio": "Look think bed mention. Understand sign a. Try pressure chance. Huge well bad admit.\nResource talk begin. General arm research role doctor note same. Sea evening occur language thousand force."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
