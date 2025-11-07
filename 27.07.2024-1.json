@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Williamson",
+    "age": 66,
+    "address": {
+        "street": "Heather Hill",
+        "city": "West Stevenborough",
+        "state": "Utah",
+        "zip": "06402"
+    },
+    "contact": {
+        "phone": "001-719-660-7902x519",
+        "servicePhone": "800280312"
+    },
+    "birthday": "1959-30-12",
+    "ip": "163.45.32.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Instead brother shake summer industry. Together bag month reason. Thousand debate toward three deal continue visit.",
+        "bio": "Sea evening born address finish positive.\nReach city support court stop. Car establish success whose short check. Face character social action nothing unit. Reflect employee security people."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
